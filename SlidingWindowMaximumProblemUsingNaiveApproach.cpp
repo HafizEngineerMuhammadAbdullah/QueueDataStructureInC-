@@ -5,9 +5,14 @@ using namespace std;
 
 // function that solve the Sliding Window Maximum Problem using Brute Force
 // Approach(Naive Approach)
-//Time Complexity: O(n * k)
-//Space Complexity: O(n)
+// Time Complexity: O(n * k)
+// Space Complexity: O(n)
 vector<int> maxSlidingWindow(vector<int> &arr, int k) {
+
+  // edge case
+  if (k == 0 || k > arr.size())
+    return {};
+
   int n = arr.size(); // store the size of array to a new variable called n
   // create an ans vector that store the largest(maximum) value of all windows
   vector<int> ans;
